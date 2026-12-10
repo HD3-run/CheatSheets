@@ -1,0 +1,21 @@
+aws_region              = "us-east-1"
+expected_aws_account_id = "000000000000" # Replace; provider refuses any other account.
+environment             = "dev"
+vpc_cidr                = "10.40.0.0/16"
+availability_zone_ids   = ["use1-az1", "use1-az2"]
+
+domain_name      = "dev.example.com"
+hosted_zone_name = "example.com" # Must be an existing public hosted zone.
+
+app_instance_type = "t3.micro"
+app_min_size      = 2
+app_desired_capacity = 2
+app_max_size      = 4
+
+db_instance_class       = "db.t4g.micro"
+db_engine_version       = "16.6" # Confirm this engine version is available in the selected region.
+db_allocated_storage    = 20
+db_max_allocated_storage = 100
+db_backup_retention_days = 1
+db_name                  = "appdb"
+db_master_username       = "app_admin"

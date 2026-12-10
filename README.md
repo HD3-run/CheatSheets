@@ -10,6 +10,7 @@ https://www.youtube.com/watch?v=fgp-t5SqQmM&list=PLdpzxOOAlwvI0O4PeKVV1-yJoX2AqI
 ## Terraform learning path
 
 - [Overview and core terms](./initials.md)
+- [Production-oriented AWS web stack walkthrough](./Examples/production-web-stack/README.md)
 
 ### Core blocks
 

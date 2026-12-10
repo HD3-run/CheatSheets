@@ -1,0 +1,9 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.plan
+tfplan
+*.tfvars
+*.tfvars.json
+backend/*.hcl
